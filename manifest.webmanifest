@@ -1,0 +1,10 @@
+{
+  "name": "MC TOUR - MC-ruter og navigation",
+  "short_name": "MC TOUR",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0b1422",
+  "theme_color": "#101b2b",
+  "description": "MC-ruter, GPX, tankstationer og seværdigheder"
+}
